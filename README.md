@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Product Manager (Next.js, Zustand, Tailwind, shadcn/ui)
 
-## Getting Started
+**Name:** DRAMANE TRAORE
+**Roll Number:** 24BCY70270
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+This project is a **Product Management / Cart System** built using **Next.js**, **Zustand**, and **shadcn/ui**.
+It demonstrates a simple CRUD-like application with **persistent state management using localStorage** and is designed as a learning project for Experiment 7.
+
+---
+
+### Features
+
+* **Create** new products dynamically
+* **Read**: view a list of products in a cart layout
+* **Update** product quantity
+* **Delete** products from the cart
+* **Dynamic Total Calculation**
+* **Persistent Storage** using localStorage
+
+---
+
+### Tech Stack
+
+* **Framework**: Next.js 16 (App Router)
+* **UI Library**: React 19
+* **Language**: TypeScript
+* **Styling**: Tailwind CSS v4
+* **State Management**: Zustand v5
+* **Persistence**: Zustand Persist Middleware (localStorage)
+* **UI Components**: shadcn/ui (Button, Input)
+
+---
+
+### Project Structure
+
+```text
+.
+├─ app/
+│  ├─ layout.tsx
+│  └─ page.tsx
+├─ components/
+│  ├─ ProductList.tsx
+│  ├─ ProductItem.tsx
+│  └─ ui/
+│     ├─ button.tsx
+│     └─ input.tsx
+├─ store/
+│  └─ useProductStore.ts
+├─ lib/
+│  └─ utils.ts
+├─ package.json
+└─ README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* Node.js v18+
+* pnpm
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+### Install & Run
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+pnpm install
+pnpm dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open:
 
-## Deploy on Vercel
+```
+http://localhost:3000
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Notes
+
+* Data is stored in localStorage
+* To reset data:
+
+```js
+localStorage.clear()
+```
